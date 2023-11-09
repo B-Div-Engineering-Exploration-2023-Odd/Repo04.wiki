@@ -1,5 +1,3 @@
-# Need Statement
-
 1. Design an automatic electronic flower which serves as a decorative piece. 
 2. It has to be touch sensitive and battery operated.                                                                                                                 3. The petals of the flower should change coulour and rotate clockwise as well as anti clockwise. 
 4. The light should be orange in colour.                                                                                                                 
