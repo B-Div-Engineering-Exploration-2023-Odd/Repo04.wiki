@@ -5,4 +5,4 @@
 4. The light should be orange in colour.                                                                                                                 
 5. The piece should be 1ft*1ft and light weight. 
 6. It should be a hanging piece and have leaves in the background.                                                                                                                                            7. It should come with an app to control the on/off, lights,music and rotation. 
-8. The budget should not be over 4000/-1. 
+8. The budget should not be over 4000/-.
