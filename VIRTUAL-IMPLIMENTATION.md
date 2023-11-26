@@ -1,8 +1,1 @@
-
-![th](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/145775635/2b7a102e-fb70-4741-a0b0-15923b52247b)
-
-![IMG-20231126-WA0009](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/526d943d-8635-41cf-b2bb-4ab584995e39)
-
-![IMG-20231126-WA0016](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/fe28ced2-61ac-43f8-b0cf-a3ac2ad7f5ad)
-![IMG-20231126-WA0017](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/30de647d-523c-4496-8128-345597a391e1)
-
+oo
