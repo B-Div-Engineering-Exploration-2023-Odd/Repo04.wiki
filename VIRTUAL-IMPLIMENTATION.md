@@ -5,5 +5,4 @@
 
 ![IMG-20231126-WA0016](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/fe28ced2-61ac-43f8-b0cf-a3ac2ad7f5ad)
 ![IMG-20231126-WA0017](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/30de647d-523c-4496-8128-345597a391e1)
-![m4RdrrrRSqCImoIiiQ3AGOY1NBPV5I1GR8dRoJXN2zI=_plaintext_638366197131301510](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/58c8306a-9594-4d65-87e0-a98e7bcf6e2e)
 
