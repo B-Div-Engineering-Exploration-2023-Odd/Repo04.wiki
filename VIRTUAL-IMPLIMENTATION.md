@@ -1,9 +1,7 @@
 
 ![6gcP1-biG3rj81VNty_HdkffONN7W-6WCWpZ3tRaN7w=_plaintext_638366197131301510](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/fc0c42e7-dde6-48fc-a436-555deb0ada31)
 ![FTzMPCFM68fkzzGsRi1Swbzg6BG33JZSqF6CjI96PNc=_plaintext_638366197131301510 - Copy (2)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/7541b094-d43b-46d3-90af-5a551adae071)
-![FTzMPCFM68fkzzGsRi1Swbzg6BG33JZSqF6CjI96PNc=_plaintext_638366197131301510 - Copy](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/4457996d-e15a-4f6a-a19d-db1cf9559b11)
-![FTzMPCFM68fkzzGsRi1Swbzg6BG33JZSqF6CjI96PNc=_plaintext_638366197131301510 - Copy](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/e048269f-7e8e-402c-81d2-886e3eb66e04)
-![IMG-20231126-WA0009](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/d58090ef-6a74-414f-9c1c-0624452a29f7)
+
 ![IMG-20231126-WA0011](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/03fd36f9-e6a4-4fb3-a110-05d218bde43c)
 ![IMG-20231126-WA0016](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/7c3437af-e8b3-442c-b255-72326f046395)
 ![IMG-20231126-WA0017](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo04/assets/146202054/f0bcf6b2-c85b-4988-9ae5-4a267cdd6e49)
