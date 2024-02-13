@@ -14,5 +14,6 @@
 |12V|300mA|360mA|
 
 #Adaptor required
+12V
 
 
